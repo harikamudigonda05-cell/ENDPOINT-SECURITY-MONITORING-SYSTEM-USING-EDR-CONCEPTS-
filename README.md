@@ -1,0 +1,2 @@
+# ENDPOINT-SECURITY-MONITORING-SYSTEM-USING-EDR-CONCEPTS-
+Endpoint Security Monitoring System using EDR concepts provides real-time monitoring, behavioral threat detection, and automated response for endpoint devices. It collects process, file, and network activity, analyzes anomalies, generates alerts and offers centralized dashboard visualization to improve cybersecurity resilience and incident response
